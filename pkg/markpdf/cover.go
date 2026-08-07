@@ -13,7 +13,7 @@ import (
 )
 
 var (
-	firstH1RE                   = regexp.MustCompile(`(?is)<h1\b[^>]*>(.*?)</h1>`)
+	firstH1RE = regexp.MustCompile(`(?is)<h1\b[^>]*>(.*?)</h1>`)
 	// The subtitle is the plain text inside the first <em> or <strong> after the
 	// H1.  Using [^<]* instead of .*? prevents the DOTALL flag from letting the
 	// capture span across HTML tag boundaries into later paragraphs — which would
